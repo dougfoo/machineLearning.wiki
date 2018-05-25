@@ -1,7 +1,8 @@
 I decided to convert some of the notebook content to Wiki so I can have true code/notebook/experimentation seperate from splash pages etc.
 
 **Doug's Machine Learning Notebooks**
-I'm new to machine learning. I was somehow inspired and started on my journey. I started with Andrew Ng's coursera free course and have been putting up example exercises and analysis on here.
+
+I'm new to machine learning - having gotten a bit interested in Jan or Feb 2018, and then dove in sometime after Ski Season in March/April.  It has been a great journey -- the perfect mix of my love of technology, hardware, software, math, and experimentation. I started with Andrew Ng's coursera free course and have been putting up example exercises and analysis on here.
 
 * Linear Regression
 * Logistical Regression
